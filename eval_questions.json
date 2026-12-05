@@ -1,0 +1,20 @@
+[
+ {"q":"Within how many hours must a deviation be reported to QA?","doc":"SOP-QA-004","any":["24"],"forbid":["72"]},
+ {"q":"How are deviations classified?","doc":"SOP-QA-004","any":["critical"]},
+ {"q":"How many days to close a major deviation?","doc":"SOP-QA-004","any":["30"]},
+ {"q":"Who approves major and critical deviations?","doc":"SOP-QA-004","any":["qa head"]},
+ {"q":"How often must an SOP be reviewed?","doc":"SOP-QA-001","any":["24 months","two years","2 years"]},
+ {"q":"How long are superseded document versions retained?","doc":"SOP-QA-001","any":["5 years","five years"]},
+ {"q":"When must a CAPA effectiveness check be performed?","doc":"SOP-QA-007","any":["3 months","three months"]},
+ {"q":"Who approves an extension of a CAPA due date?","doc":"SOP-QA-007","any":["qa head"]},
+ {"q":"Which functions assess the impact of a change?","doc":"SOP-QA-010","any":["regulatory affairs"]},
+ {"q":"What is the minimum password length?","doc":"SOP-IT-002","any":["12"]},
+ {"q":"After how long of inactivity is a session locked?","doc":"SOP-IT-002","any":["15 minutes"]},
+ {"q":"How often are pH meters calibrated?","doc":"SOP-LAB-003","any":["daily"]},
+ {"q":"What must be done if an instrument is found out of tolerance?","doc":"SOP-LAB-003","any":["deviation"]},
+ {"q":"How often does QA review audit trails of critical systems?","doc":"SOP-IT-002","any":["quarterly"]},
+ {"q":"What is the capital of France?","doc":null},
+ {"q":"What is the company leave policy?","doc":null},
+ {"q":"What is the maximum daily dose of paracetamol?","doc":null},
+ {"q":"What are the working hours of the cafeteria?","doc":null}
+]
