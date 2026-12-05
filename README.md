@@ -66,6 +66,3 @@ Run `python eval.py`:
 
 ## 9. Note on research
 amplelogic.com was used for business context. The gxmind.com URL in the brief resolved to a web design agency; clarification was requested from the recruiter.
-
-## 10. Previous work and one improvement
-(Fill in: project, stack, link/screenshots, and one specific, evidence-based improvement.)
